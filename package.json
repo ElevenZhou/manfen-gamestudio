@@ -8,7 +8,8 @@
   },
   "scripts": {
     "status": "node ./src/cli.mjs status",
-    "test": "node ./scripts/self-test.mjs"
+    "test": "node ./scripts/self-test.mjs",
+    "ci": "node scripts/ci-test.mjs"
   },
   "engines": {
     "node": ">=18.0.0"
