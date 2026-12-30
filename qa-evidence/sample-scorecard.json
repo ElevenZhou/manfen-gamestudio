@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0.0",
+  "evaluator": "Manfen GameStudio Independent Evaluator",
+  "evaluatedAt": "2026-12-30T19:16:28.834Z",
+  "target": {
+    "path": "\\\\192.168.31.110\\05_projects\\active\\Dev-Nas\\测试-国模开发游戏\\Game dev tools\\runs\\20261228_gemini-helium-medium_02-web-3d",
+    "name": "20261228_gemini-helium-medium_02-web-3d",
+    "engine": "web",
+    "reportPath": "qa-evidence/report.json"
+  },
+  "totalScore": 100,
+  "maxScore": 100,
+  "grade": "S",
+  "verdict": "PASS",
+  "breakdown": {
+    "build": {
+      "score": 20,
+      "max": 20,
+      "findings": [
+        "package.json valid",
+        "dist/ ready (2 non-empty artifacts, index.html present)"
+      ]
+    },
+    "runtimeZeroError": {
+      "score": 25,
+      "max": 25,
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "findings": [
+        "Zero runtime errors (consoleErrorCount=0, pageErrorCount=0)"
+      ]
+    },
+    "visualEvidence": {
+      "score": 20,
+      "max": 20,
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "validScreenshotCount": 3,
+      "screenshots": [
+        {
+          "path": "qa-evidence/01-start.png",
+          "exists": true,
+          "sizeBytes": 195520,
+          "valid": true
+        },
+        {
+          "path": "qa-evidence/02-gameplay.png",
+          "exists": true,
+          "sizeBytes": 217214,
+          "valid": true
+        },
+        {
+          "path": "qa-evidence/03-explore.png",
+          "exists": true,
+          "sizeBytes": 224587,
+          "valid": true
+        }
+      ],
+      "findings": [
+        "3 non-empty screenshots verified",
+        "Canvas verified: 1280x720"
+      ]
+    },
+    "assertions": {
+      "score": 25,
+      "max": 25,
+      "passed": 7,
+      "total": 7,
+      "passRate": 1,
+      "failedAssertions": [],
+      "findings": [
+        "7/7 assertions passed (100%)"
+      ]
+    },
+    "engineeringConfig": {
+      "score": 10,
+      "max": 10,
+      "findings": [
+        "Parameterized config found: src/config.ts",
+        "tsconfig.json present",
+        "Build/verify automation scripts present"
+      ]
+    }
+  }
+}

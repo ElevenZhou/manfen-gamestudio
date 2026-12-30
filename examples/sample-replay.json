@@ -1,0 +1,88 @@
+{
+  "name": "3d-lantern-exploration-smoke",
+  "version": "1.0",
+  "seed": 20261231,
+  "description": "Deterministic input replay verifying title screen -> start -> 3D movement -> camera yaw -> mute toggle.",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "steps": [
+    {
+      "type": "wait",
+      "ms": 500
+    },
+    {
+      "type": "assert",
+      "target": "state.phase",
+      "op": "==",
+      "expected": "title",
+      "message": "Game boots into title phase"
+    },
+    {
+      "type": "click",
+      "selector": "#start-button",
+      "button": "left"
+    },
+    {
+      "type": "wait",
+      "ms": 300
+    },
+    {
+      "type": "assert",
+      "target": "state.phase",
+      "op": "==",
+      "expected": "playing",
+      "message": "Clicking start enters playing phase"
+    },
+    {
+      "type": "keydown",
+      "key": "w",
+      "code": "KeyW"
+    },
+    {
+      "type": "wait",
+      "ms": 800
+    },
+    {
+      "type": "keyup",
+      "key": "w",
+      "code": "KeyW"
+    },
+    {
+      "type": "keydown",
+      "key": "ArrowRight",
+      "code": "ArrowRight"
+    },
+    {
+      "type": "wait",
+      "ms": 400
+    },
+    {
+      "type": "keyup",
+      "key": "ArrowRight",
+      "code": "ArrowRight"
+    },
+    {
+      "type": "assert",
+      "expr": "state.playerZ < 3.2 && Math.abs(state.cameraYaw) > 0.05",
+      "message": "Player moved in 3D space and camera rotated"
+    },
+    {
+      "type": "keydown",
+      "key": "m",
+      "code": "KeyM"
+    },
+    {
+      "type": "keyup",
+      "key": "m",
+      "code": "KeyM"
+    },
+    {
+      "type": "assert",
+      "target": "state.muted",
+      "op": "truthy",
+      "message": "Mute hotkey toggles audio mute state"
+    }
+  ]
+}

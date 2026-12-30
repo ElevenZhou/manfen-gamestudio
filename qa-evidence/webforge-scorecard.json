@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "evaluator": "Manfen GameStudio Independent Evaluator",
+  "evaluatedAt": "2026-12-30T19:18:42.624Z",
+  "target": {
+    "path": "\\\\192.168.31.110\\05_projects\\active\\Dev-Nas\\测试-国模开发游戏\\Game dev tools\\manfen\\manfen-webforge",
+    "name": "manfen-webforge",
+    "engine": "web",
+    "reportPath": "qa-evidence/report.json"
+  },
+  "totalScore": 96,
+  "maxScore": 100,
+  "grade": "S",
+  "verdict": "PASS",
+  "breakdown": {
+    "build": {
+      "score": 20,
+      "max": 20,
+      "findings": [
+        "package.json valid",
+        "dist/ ready (2 non-empty artifacts, index.html present)"
+      ]
+    },
+    "runtimeZeroError": {
+      "score": 25,
+      "max": 25,
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "findings": [
+        "Zero runtime errors (consoleErrorCount=0, pageErrorCount=0)"
+      ]
+    },
+    "visualEvidence": {
+      "score": 20,
+      "max": 20,
+      "canvas": null,
+      "validScreenshotCount": 4,
+      "screenshots": [
+        {
+          "path": "qa-evidence/01-title.png",
+          "exists": true,
+          "sizeBytes": 149644,
+          "valid": true
+        },
+        {
+          "path": "qa-evidence/02-playing.png",
+          "exists": true,
+          "sizeBytes": 151489,
+          "valid": true
+        },
+        {
+          "path": "qa-evidence/03-action.png",
+          "exists": true,
+          "sizeBytes": 176530,
+          "valid": true
+        },
+        {
+          "path": "qa-evidence/04-pause.png",
+          "exists": true,
+          "sizeBytes": 177380,
+          "valid": true
+        }
+      ],
+      "findings": [
+        "4 non-empty screenshots verified"
+      ]
+    },
+    "assertions": {
+      "score": 25,
+      "max": 25,
+      "passed": 8,
+      "total": 8,
+      "passRate": 1,
+      "failedAssertions": [],
+      "findings": [
+        "8/8 assertions passed (100%)"
+      ]
+    },
+    "engineeringConfig": {
+      "score": 6,
+      "max": 10,
+      "findings": [
+        "No dedicated parameterized config file found (e.g. src/config.ts)",
+        "tsconfig.json present",
+        "Build/verify automation scripts present"
+      ]
+    }
+  }
+}

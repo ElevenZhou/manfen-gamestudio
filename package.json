@@ -1,0 +1,17 @@
+{
+  "name": "@manfen/gamestudio",
+  "version": "0.1.0",
+  "description": "Manfen GameStudio — Zero-dependency AI Game Dev Agent Harness, Independent Evaluator, Deterministic Input Replay & Asset License Ledger",
+  "type": "module",
+  "bin": {
+    "manfen": "./src/cli.mjs"
+  },
+  "scripts": {
+    "status": "node ./src/cli.mjs status",
+    "test": "node ./scripts/self-test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,42 @@
+{
+  "brand": "Manfen (满分)",
+  "project": "Manfen GameStudio",
+  "version": "0.1.0",
+  "models": {
+    "architect": "byok:primary-reasoning-model",
+    "builder": "byok:coding-model",
+    "evaluator": "byok:independent-vision-model",
+    "localFallback": "ollama:qwen2.5-coder"
+  },
+  "enginePlugins": [
+    {
+      "id": "manfen-webforge",
+      "type": "web",
+      "path": "../manfen-webforge",
+      "verifyCommand": "npm run verify"
+    },
+    {
+      "id": "manfen-godot-bridge",
+      "type": "godot",
+      "path": "../manfen-godot-bridge",
+      "verifyCommand": "godot --headless --check-only"
+    }
+  ],
+  "assetPipelines": [
+    "blender-mcp",
+    "procedural-geometry",
+    "web-audio-synth",
+    "cc0-palette-pack"
+  ],
+  "humanGates": [
+    "gate_1_one_page_brief",
+    "gate_2_playable_vertical_slice",
+    "gate_3_visual_and_perf_signoff"
+  ],
+  "evaluatorIsolation": {
+    "enabled": true,
+    "requireZeroConsoleErrors": true,
+    "requireScreenshots": true,
+    "requireReplayPass": true
+  }
+}

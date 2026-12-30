@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "generator": "Manfen GameStudio Asset License Ledger",
+  "scannedAt": "2026-12-30T19:16:27.999Z",
+  "rootDirectory": "\\\\192.168.31.110\\05_projects\\active\\Dev-Nas\\测试-国模开发游戏\\Game dev tools\\runs\\20261228_gemini-helium-medium_02-web-3d",
+  "summary": {
+    "totalAssets": 3,
+    "compliant": 0,
+    "flagged": 3,
+    "byCategory": {
+      "image": 3
+    },
+    "flaggedPaths": [
+      "qa-evidence/01-start.png",
+      "qa-evidence/02-gameplay.png",
+      "qa-evidence/03-explore.png"
+    ]
+  },
+  "assets": [
+    {
+      "path": "qa-evidence/01-start.png",
+      "ext": ".png",
+      "category": "image",
+      "sizeBytes": 195520,
+      "sha256": "754382119300c4935fb6712d08ab690961c13843de495ec2c94ab93ade614351",
+      "source": "UNKNOWN",
+      "license": "UNKNOWN",
+      "author": "UNKNOWN",
+      "usage": "unclassified",
+      "status": "flagged_uncredited"
+    },
+    {
+      "path": "qa-evidence/02-gameplay.png",
+      "ext": ".png",
+      "category": "image",
+      "sizeBytes": 217214,
+      "sha256": "432720478a8ea553f1478ee79a018bc7eca42802f9f62d649258580658a540b3",
+      "source": "UNKNOWN",
+      "license": "UNKNOWN",
+      "author": "UNKNOWN",
+      "usage": "unclassified",
+      "status": "flagged_uncredited"
+    },
+    {
+      "path": "qa-evidence/03-explore.png",
+      "ext": ".png",
+      "category": "image",
+      "sizeBytes": 224587,
+      "sha256": "965b74a95d5c29dcef655516993a24da25aa5db63a45a5a612f8786b7eadae15",
+      "source": "UNKNOWN",
+      "license": "UNKNOWN",
+      "author": "UNKNOWN",
+      "usage": "unclassified",
+      "status": "flagged_uncredited"
+    }
+  ]
+}
